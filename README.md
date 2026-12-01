@@ -1,11 +1,6 @@
 
 # TipSplit — Tip Calculator & Bill Splitter
 
-**Course:** Mobile App Development — Midterm Project  
-**App Choice:** Option #5 — Tip Calculator & Bill Splitter
-
-
-
 ## Table of Contents
 1. [Overview of the Project](#1-overview-of-the-project)
 2. [Event Handling & Data Flow](#2-event-handling--data-flow)
@@ -18,8 +13,7 @@
 
 ## 1. Overview of the Project
 
-### ~ App Choice & Purpose
-I chose **Option #5: The Tip Calculator & Bill Splitter**. 
+### ~ Purpose
 The app is a clean, single-screen utility designed to help users calculate a tip, total bill, and per-person split in real-time. 
 *   **UI Elements:** It features a bill amount `TextField`, a row of Material 3 `FilterChip`s for quick tip percentages (10%, 15%, 20%, plus a custom option), and a row of `+`/`-` buttons to adjust the number of people splitting the bill.
 *   **Output:** A breakdown card displays the tip amount, total bill, and per-person share.
@@ -72,8 +66,6 @@ fun onBillChanged(newValue: String) {
 ### ~ UI Update (Recomposition)
 The `TipScreen` uses `collectAsStateWithLifecycle()` to observe the `StateFlow`. 
 When the ViewModel emits the new `TipUiState`, the Composable receives it and triggers a **recomposition**. Because values like `tipAmount` are computed getters, they instantly re-evaluate and display the new totals on the screen.
-
-
 
 
 
